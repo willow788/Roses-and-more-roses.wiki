@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**Getting these roses blooming on your machine! **
+**Getting these roses blooming on your machine!**
 
 *It's easier than you think* 🌹
 
